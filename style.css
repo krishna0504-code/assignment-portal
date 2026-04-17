@@ -1,0 +1,124 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background with gradient */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Main container */
+.main {
+  width: 85%;
+  max-width: 900px;
+  margin: 60px auto;
+}
+
+/* Profile Section */
+.profile-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease;
+}
+
+.profile-box h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.profile-box p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Assignment Grid */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Assignment Card */
+.assignment {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border-left: 5px solid #667eea;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  animation: slideUp 0.6s ease;
+}
+
+/* Hover effect */
+.assignment:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Text */
+.assignment h2 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.assignment p {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Button */
+.assignment a {
+  text-decoration: none;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Button hover animation */
+.assignment a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
